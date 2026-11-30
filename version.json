@@ -1,5 +1,16 @@
 {
-  "version": "0.50",
+  "version": "0.60",
   "url": "https://github.com/PerleTqn/cg-site/releases/latest",
-  "notes": "Nouvelle version disponible"
+  "notes": "Mode Salon, guide de l'application, connexion mémorisée 90 jours et protection renforcée.",
+  "patchTitle": "Mode Salon & Animation « Vague d'étoile »",
+  "patchItems": [
+    "Nouveau « Mode Salon » : Une interface pensée pour votre confort et votre immersion, qui fonctionne au clavier, à la souris et avec les manettes Xbox et PS5.",
+    "App & Mode Salon : Choisissez le fond animé « Vague d'étoile » ou « Étoiles ». La couleur est personnalisable, ainsi que sa direction, dans les « Paramètres ».",
+    "Mode Salon : Vous pouvez sélectionner le .exe d'un programme pour le lancer directement, et le retirer quand vous voulez.",
+    "Guide : Un guide a été mis en place pour faciliter la compréhension de l'application et du Mode Salon. Vous pouvez le revoir à tout moment.",
+    "Animation App & Mode Salon : Refonte de toute l'animation globale de l'application et du Mode Salon.",
+    "Session Discord : La session Discord est mémorisée 90 jours. Après ce délai, vous devez vous reconnecter pour avoir accès à l'application. Plus besoin de se reconnecter à chaque fois.",
+    "« Se déconnecter » et « Réinitialiser la connexion » effacent complètement votre session Discord. Disponible dès le lancement de l'application si vous voulez changer de compte Discord.",
+    "Mises à jour de l'application : Désormais, les mises à jour sont automatiques, signées et directement dans l'application. Plus besoin de télécharger 10 000 .exe supplémentaires."
+  ]
 }
