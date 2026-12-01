@@ -1,7 +1,7 @@
 {
   "version": "0.61",
   "url": "https://github.com/PerleTqn/cg-site/releases/latest",
-  "notes": "Badges, tailles et jaquettes des films",
+  "notes": "Le badge (VO - FR - 2K - SUB…) s'affiche à côté du type Film, Série ou Anime. • La taille du téléchargement apparaît dans la fiche des films, séries et animés. • Le Mode Salon utilise la jaquette portrait des films, séries et animés. • Correction : la taille et la jaquette portrait des films s'enregistrent correctement dans l'administration. • Correction : le badge apparaît dans les annonces Discord.",
   "patchTitle": "Badges, tailles et jaquettes des films",
   "patchItems": [
     "Le badge (VO - FR - 2K - SUB…) s'affiche à côté du type Film, Série ou Anime.",
