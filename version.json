@@ -1,17 +1,34 @@
 {
-  "version": "0.61",
+  "version": "0.70",
   "url": "https://github.com/PerleTqn/cg-site/releases/latest",
-  "notes": "Le badge (VO - FR - 2K - SUB…) s'affiche à côté du type Film, Série ou Anime. • La taille du téléchargement apparaît dans la fiche des films, séries et animés. • Le Mode Salon utilise la jaquette portrait des films, séries et animés. • Correction : la taille et la jaquette portrait des films s'enregistrent correctement dans l'administration. • Correction : le badge apparaît dans les annonces Discord.",
-  "patchTitle": "Badges, tailles et jaquettes des films",
-  "patchItems": [
-    "Le badge (VO - FR - 2K - SUB…) s'affiche à côté du type Film, Série ou Anime.",
-    "La taille du téléchargement apparaît dans la fiche des films, séries et animés.",
-    "Le Mode Salon utilise la jaquette portrait des films, séries et animés.",
-    "Correction : la taille et la jaquette portrait des films s'enregistrent correctement dans l'administration.",
-    "Correction : le badge apparaît dans les annonces Discord."
+  "notes": "L'application a été reconstruite en Rust, plus légère et plus rapide. • Mises à jour automatiques disponibles. • Barre de fenêtre Windows 11 native ajoutée à l'app, avec le volet Snap Layouts. • Fenêtre déplaçable par l'en-tête, redimensionnable par les bords, responsive.",
+  "notesList": [
+    "L'application a été reconstruite en Rust, plus légère et plus rapide.",
+    "Mises à jour automatiques disponibles.",
+    "Barre de fenêtre Windows 11 native ajoutée à l'app, avec le volet Snap Layouts.",
+    "Fenêtre déplaçable par l'en-tête, redimensionnable par les bords, responsive.",
+    "Refonte du menu des membres et du menu principal.",
+    "Le bot CG Verif compte le nombre d'utilisateurs connectés en simultané sur l'app PC.",
+    "Plus besoin de se reconnecter à chaque fois avec Discord : ajout d'une vérification rapide en interne.",
+    "Admin : ajout de la permission d'ajouter des admins directement depuis l'app CG et le site admin.",
+    "Admin : historique des modifications avec logs ajoutés dans le site admin et logs Discord.",
+    "Admin : sauvegarde automatique du catalogue tous les mois."
   ],
-  "file": "https://github.com/PerleTqn/cg-site/releases/download/v0.61/CG_Game_App.exe",
-  "sha256": "0cf8c5161ae6c741375283669906bc97a61f3730e21a27e9bf79b27eb7392e2f",
-  "sig": "p6evpV9uxjcmOMc1lnqv8aRDLqyIy87sV85p5Wqt5nneiQ2CnR//s3pcIwkODn8BFW/miIaJz1Rd5ce1EKz3Dg==",
-  "size": 71795651
+  "patchTitle": "Nouveautés de la 0.70",
+  "patchItems": [
+    "L'application a été reconstruite en Rust, plus légère et plus rapide.",
+    "Mises à jour automatiques disponibles.",
+    "Barre de fenêtre Windows 11 native ajoutée à l'app, avec le volet Snap Layouts.",
+    "Fenêtre déplaçable par l'en-tête, redimensionnable par les bords, responsive.",
+    "Refonte du menu des membres et du menu principal.",
+    "Le bot CG Verif compte le nombre d'utilisateurs connectés en simultané sur l'app PC.",
+    "Plus besoin de se reconnecter à chaque fois avec Discord : ajout d'une vérification rapide en interne.",
+    "Admin : ajout de la permission d'ajouter des admins directement depuis l'app CG et le site admin.",
+    "Admin : historique des modifications avec logs ajoutés dans le site admin et logs Discord.",
+    "Admin : sauvegarde automatique du catalogue tous les mois."
+  ],
+  "file": "https://github.com/PerleTqn/cg-site/releases/download/v0.70/cg-launcher.exe",
+  "sha256": "0cca3715b6febb9a11a3034a8b76212cbdeaef79a8defff90458e0860f34d051",
+  "sig": "lBrIG7ZWXhhK9A8zD1+hBUoOWXjKLT53g0YMo14GMGUeCsYwjZayQ4h5WE4hbstJVkqOLot7A50kMnJp+IZRBg==",
+  "size": 59056640
 }
