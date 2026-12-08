@@ -10,7 +10,7 @@
     "Correction : la taille et la jaquette portrait des films s'enregistrent correctement dans l'administration.",
     "Correction : le badge apparaît dans les annonces Discord."
   ],
-  "file": "https://github.com/PerleTqn/cg-site/releases/download/v0.71-test/cg-launcher.exe",
+  "file": "https://github.com/PerleTqn/cg-site/releases/download/v0.70/cg-launcher.exe",
   "sha256": "cc84b1144a58d80cca7c80165ea711f2855e0e2818d2d75f5340aaec2e6b7cff",
   "sig": "jzO6ax98I9N3DfNFOnVL+u3rAmvee9VTlWM+zrJw975mjWKitysOwlf/RISyoYOsLXm47rTp29M8p8qLzj0dBw==",
   "size": 59056640
