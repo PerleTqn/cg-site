@@ -1,34 +1,9 @@
 {
-  "version": "0.70",
+  "version": "1.0",
   "url": "https://github.com/PerleTqn/cg-site/releases/latest",
-  "notes": "L'application a été reconstruite en Rust, plus légère et plus rapide. • Mises à jour automatiques disponibles. • Barre de fenêtre Windows 11 native ajoutée à l'app, avec le volet Snap Layouts. • Fenêtre déplaçable par l'en-tête, redimensionnable par les bords, responsive.",
-  "notesList": [
-    "L'application a été reconstruite en Rust, plus légère et plus rapide.",
-    "Mises à jour automatiques disponibles.",
-    "Barre de fenêtre Windows 11 native ajoutée à l'app, avec le volet Snap Layouts.",
-    "Fenêtre déplaçable par l'en-tête, redimensionnable par les bords, responsive.",
-    "Refonte du menu des membres et du menu principal.",
-    "Le bot CG Verif compte le nombre d'utilisateurs connectés en simultané sur l'app PC.",
-    "Plus besoin de se reconnecter à chaque fois avec Discord : ajout d'une vérification rapide en interne.",
-    "Admin : ajout de la permission d'ajouter des admins directement depuis l'app CG et le site admin.",
-    "Admin : historique des modifications avec logs ajoutés dans le site admin et logs Discord.",
-    "Admin : sauvegarde automatique du catalogue tous les mois."
-  ],
-  "patchTitle": "Nouveautés de la 0.70",
-  "patchItems": [
-    "L'application a été reconstruite en Rust, plus légère et plus rapide.",
-    "Mises à jour automatiques disponibles.",
-    "Barre de fenêtre Windows 11 native ajoutée à l'app, avec le volet Snap Layouts.",
-    "Fenêtre déplaçable par l'en-tête, redimensionnable par les bords, responsive.",
-    "Refonte du menu des membres et du menu principal.",
-    "Le bot CG Verif compte le nombre d'utilisateurs connectés en simultané sur l'app PC.",
-    "Plus besoin de se reconnecter à chaque fois avec Discord : ajout d'une vérification rapide en interne.",
-    "Admin : ajout de la permission d'ajouter des admins directement depuis l'app CG et le site admin.",
-    "Admin : historique des modifications avec logs ajoutés dans le site admin et logs Discord.",
-    "Admin : sauvegarde automatique du catalogue tous les mois."
-  ],
-  "file": "https://github.com/PerleTqn/cg-site/releases/download/v0.70/cg-launcher.exe",
-  "sha256": "0cca3715b6febb9a11a3034a8b76212cbdeaef79a8defff90458e0860f34d051",
-  "sig": "lBrIG7ZWXhhK9A8zD1+hBUoOWXjKLT53g0YMo14GMGUeCsYwjZayQ4h5WE4hbstJVkqOLot7A50kMnJp+IZRBg==",
-  "size": 59056640
+  "notes": "CG Launcher 1.0 : nouvelle interface, téléchargements et installation intégrés, mode administrateur repensé.",
+  "file": "https://github.com/PerleTqn/cg-site/releases/download/v1.0/cg-launcher.exe",
+  "sha256": "5a7cb7a5a59068912e9803370f7d3f09a5a744b7c50d1bd2fcb5ed0bb517945f",
+  "sig": "MfBZik1sUQuhFWxCFgwnr1gWARXnKAPzP/8Kr6Ek5v7bjsc7Mo4LHMJFVncyr/hLgsq8nugSukW8rZrrqpbpAQ==",
+  "size": 66930176
 }
