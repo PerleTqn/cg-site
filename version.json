@@ -1,9 +1,9 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "url": "https://github.com/PerleTqn/cg-site/releases/latest",
-  "notes": "CG Launcher 1.0 : nouvelle interface, téléchargements et installation intégrés, mode administrateur repensé.",
-  "file": "https://github.com/PerleTqn/cg-site/releases/download/v1.0/cg-launcher.exe",
-  "sha256": "5a7cb7a5a59068912e9803370f7d3f09a5a744b7c50d1bd2fcb5ed0bb517945f",
-  "sig": "MfBZik1sUQuhFWxCFgwnr1gWARXnKAPzP/8Kr6Ek5v7bjsc7Mo4LHMJFVncyr/hLgsq8nugSukW8rZrrqpbpAQ==",
-  "size": 66930176
+  "notes": "CG Launcher 1.1 : cartes vivantes, bandes-annonces au survol, nouveau slider et catalogue mis à jour en direct.",
+  "file": "https://github.com/PerleTqn/cg-site/releases/download/v1.1/cg-launcher.exe",
+  "sha256": "63cb147986d274e4f77e348bec70a048cdbd8b1d645e8747551c3d63201b9db4",
+  "sig": "QMq6cON+DOLrO6rimLYZhvASlDlbXM5mWb+WXyTmV7dLN0IugSuGGSv0b3+dt22UrwGZ0dJ3EWj+bXzBzcMjDw==",
+  "size": 67098112
 }
