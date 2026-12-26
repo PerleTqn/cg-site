@@ -1,9 +1,8 @@
 {
-  "version": "1.1",
-  "url": "https://github.com/PerleTqn/cg-site/releases/latest",
-  "notes": "CG Launcher 1.1 : cartes vivantes, bandes-annonces au survol, nouveau slider et catalogue mis à jour en direct.",
-  "file": "https://github.com/PerleTqn/cg-site/releases/download/v1.1/cg-launcher.exe",
-  "sha256": "63cb147986d274e4f77e348bec70a048cdbd8b1d645e8747551c3d63201b9db4",
-  "sig": "QMq6cON+DOLrO6rimLYZhvASlDlbXM5mWb+WXyTmV7dLN0IugSuGGSv0b3+dt22UrwGZ0dJ3EWj+bXzBzcMjDw==",
-  "size": 67098112
+  "version": "1.3",
+  "file": "https://github.com/PerleTqn/cg-site/releases/download/v1.3/cg-launcher.exe",
+  "sha256": "70ed8490ee5c75db32b1f23ba40ff7f1f4f8b55eaf24646a8100749624e24e11",
+  "sig": "g1pAcVJkc5/rppOyHuO+S0c8Lgeaj+IskNyrvn4eev+qX07PmwNW1h4hvwacO2v8p0YTVEe5cjzqjhrPEmCACw==",
+  "size": 61511168,
+  "notes": "CG Launcher 1.3"
 }
